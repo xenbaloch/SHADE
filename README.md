@@ -1,16 +1,21 @@
-## SHADE
-# Backlit Low-Light Image Enhancement via RAW-Guided Shadow and Tone Refinement
+# RAWLift
 
-The code and supplementary material will be available at: https://github.com/xenbaloch/SHADE
+## A 14-Bit RAW Benchmark and Adaptive Tone Curves for Backlit Low-Light Restoration
 
-The dataset is available at: https://dx.doi.org/10.21227/cdqg-q549
+RAWLift is an image restoration method for scenes with deep foreground shadows and localized backlighting. It combines Bayer-plane filtering, selective shadow lifting, and adaptive tone curves.
 
-Please cite the dataset if you find it useful:
+## Dataset
+
+**Dataset:** [**BALit on IEEE DataPort**](https://doi.org/10.21227/cdqg-q549)
+
+BALit pairs 14-bit RAW captures with references retouched from the same exposure.
+
+Please cite the dataset if you use it:
 
 ```bibtex
 @data{cdqg-q549-26,
   doi = {10.21227/cdqg-q549},
-  url = {https://dx.doi.org/10.21227/cdqg-q549},
+  url = {https://doi.org/10.21227/cdqg-q549},
   author = {MUHAMMAD ZAIN UL ABIDEEN},
   publisher = {IEEE Dataport},
   title = {BALit: Dataset for Backlit Low-Light Image Enhancement},
@@ -18,4 +23,8 @@ Please cite the dataset if you find it useful:
 }
 ```
 
-For details, contact: mzain771@outlook.com
+## Code and supplementary material
+
+Code and supplementary material will be released through the [RAWLift project repository](https://github.com/xenbaloch/SHADE).
+
+For questions, contact [Muhammad Zain Ul Abideen](mailto:mzain771@outlook.com).
